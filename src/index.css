@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Preserve HTML formatting in the editor */
+.preserve-formatting {
+  /* Preserve all HTML elements' default styles */
+  font-family: inherit;
+}
+
+.preserve-formatting h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 0.67em 0;
+}
+
+.preserve-formatting h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0.83em 0;
+}
+
+.preserve-formatting h3 {
+  font-size: 1.17em;
+  font-weight: bold;
+  margin: 1em 0;
+}
+
+.preserve-formatting h4 {
+  font-size: 1em;
+  font-weight: bold;
+  margin: 1.33em 0;
+}
+
+.preserve-formatting h5 {
+  font-size: 0.83em;
+  font-weight: bold;
+  margin: 1.67em 0;
+}
+
+.preserve-formatting h6 {
+  font-size: 0.67em;
+  font-weight: bold;
+  margin: 2.33em 0;
+}
+
+.preserve-formatting p {
+  margin: 1em 0;
+}
+
+.preserve-formatting ul {
+  list-style-type: disc;
+  margin: 1em 0;
+  padding-left: 40px;
+}
+
+.preserve-formatting ol {
+  list-style-type: decimal;
+  margin: 1em 0;
+  padding-left: 40px;
+}
+
+.preserve-formatting li {
+  display: list-item;
+}
+
+.preserve-formatting blockquote {
+  margin: 1em 40px;
+  padding-left: 15px;
+  border-left: 4px solid #ddd;
+}
+
+.preserve-formatting pre {
+  font-family: monospace;
+  white-space: pre;
+  margin: 1em 0;
+  padding: 10px;
+  background-color: #f4f4f4;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+.preserve-formatting code {
+  font-family: monospace;
+  background-color: #f4f4f4;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+.preserve-formatting table {
+  border-collapse: collapse;
+  margin: 1em 0;
+  width: 100%;
+}
+
+.preserve-formatting th,
+.preserve-formatting td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.preserve-formatting th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.preserve-formatting a {
+  color: #0066cc;
+  text-decoration: underline;
+}
+
+.preserve-formatting a:hover {
+  color: #0052a3;
+}
+
+.preserve-formatting strong,
+.preserve-formatting b {
+  font-weight: bold;
+}
+
+.preserve-formatting em,
+.preserve-formatting i {
+  font-style: italic;
+}
+
+.preserve-formatting u {
+  text-decoration: underline;
+}
+
+.preserve-formatting strike,
+.preserve-formatting s {
+  text-decoration: line-through;
+}
+
+.preserve-formatting hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 1em 0;
+}
+
+.preserve-formatting img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Preserve any inline styles */
+.preserve-formatting [style] {
+  /* This ensures inline styles take precedence */
+}
+
+/* Make sure contenteditable preserves formatting */
+.preserve-formatting[contenteditable="true"]:focus {
+  outline: none;
+}
+
+/* Preserve classes from uploaded HTML */
+.preserve-formatting * {
+  /* Allow all existing classes to work */
+}
